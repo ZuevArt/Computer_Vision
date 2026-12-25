@@ -1,0 +1,27 @@
+Ячейка 6 · FineTuningMNIST.ipynb
+Before: scratch letters=3.85%, transfer letters=2.78%, transfer Fashion=93.67%
+Epoch 01: val_acc=91.95%
+Epoch 02: val_acc=91.86%
+Epoch 03: val_acc=93.56%
+Epoch 04: val_acc=93.55%
+Epoch 05: val_acc=93.71%
+Epoch 06: val_acc=94.42%
+Epoch 07: val_acc=94.54%
+Epoch 08: val_acc=94.45%
+Epoch 09: val_acc=94.42%
+Epoch 10: val_acc=94.70%
+Epoch 11: val_acc=94.59%
+Epoch 12: val_acc=94.65%
+Epoch 01: val_acc=86.28%
+Epoch 02: val_acc=90.01%
+Epoch 03: val_acc=91.14%
+Epoch 04: val_acc=92.09%
+Epoch 05: val_acc=92.64%
+Epoch 06: val_acc=93.00%
+Epoch 07: val_acc=93.22%
+Epoch 08: val_acc=93.32%
+Epoch 09: val_acc=93.61%
+Epoch 10: val_acc=93.53%
+Epoch 11: val_acc=93.81%
+Epoch 12: val_acc=93.91%
+After: scratch letters=94.47%, transfer letters=93.82%, transfer Fashion=56.43%

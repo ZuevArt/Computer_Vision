@@ -1,0 +1,43 @@
+{
+  "baseline_best_accuracy": 0.7005,
+  "baseline_best_epoch": 15,
+  "optimized_best_epoch": 80,
+  "optimized_accuracy": 0.9432,
+  "optimized_f1_micro": 0.9432,
+  "optimized_f1_macro": 0.9432579161017033,
+  "validation_size": 10000,
+  "train_size": 40000,
+  "test_used": false,
+  "pretrained": false,
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+  "baseline_config": {
+    "name": "resnet_1_4",
+    "epochs": 15,
+    "lr": 0.001,
+    "augmentation": false,
+    "normalization": "mean=std=0.5",
+    "pretrained": false,
+    "batch_size": 256
+  },
+  "optimized_config": {
+    "name": "resnet_1_5",
+    "epochs": 80,
+    "lr": 0.1,
+    "weight_decay": 0.0005,
+    "cosine": true,
+    "label_smoothing": 0.1,
+    "augmentation": "per-image random crop padding=4 reflect, horizontal flip p=0.5",
+    "normalization_mean": [
+      0.4914,
+      0.4822,
+      0.4465
+    ],
+    "normalization_std": [
+      0.247,
+      0.2435,
+      0.2616
+    ],
+    "pretrained": false,
+    "batch_size": 256
+  }
+}

@@ -1,0 +1,26 @@
+Ячейка 4 · FashionMNIST.ipynb
+468202
+Ячейка 5 · FashionMNIST.ipynb
+Epoch: 1, val accuracy: 0.8878
+Epoch: 2, val accuracy: 0.9018
+Epoch: 3, val accuracy: 0.8994
+Epoch: 4, val accuracy: 0.9134
+Epoch: 5, val accuracy: 0.9236
+Epoch: 6, val accuracy: 0.9246
+Epoch: 7, val accuracy: 0.9194
+Epoch: 8, val accuracy: 0.9272
+Epoch: 9, val accuracy: 0.9292
+Epoch: 10, val accuracy: 0.9326
+Epoch: 11, val accuracy: 0.9304
+Epoch: 12, val accuracy: 0.932
+Epoch: 13, val accuracy: 0.9306
+Epoch: 14, val accuracy: 0.9376
+Epoch: 15, val accuracy: 0.9376
+Epoch: 16, val accuracy: 0.9338
+Epoch: 17, val accuracy: 0.9352
+Epoch: 18, val accuracy: 0.9396
+Epoch: 19, val accuracy: 0.9374
+Epoch: 20, val accuracy: 0.9374
+Best val: 0.9396
+Ячейка 6 · FashionMNIST.ipynb
+Train: 0.9849833250045776, test: 0.9366999864578247

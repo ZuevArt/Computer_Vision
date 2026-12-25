@@ -1,0 +1,32 @@
+{
+  "best_epoch": 49,
+  "val_loss": 0.18551906943321228,
+  "f1_micro": 0.9703859380970578,
+  "f1_macro": 0.9251516207166515,
+  "accuracy": 0.9703859380970578,
+  "train_size": 15699,
+  "val_size": 5234,
+  "classes": 42,
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+  "baseline_f1_micro": 0.8091325945739396,
+  "config": {
+    "seed": 42,
+    "architecture": "standard ResNet18",
+    "pretrained": false,
+    "image_size": [
+      224,
+      224
+    ],
+    "batch_size": 64,
+    "epochs": 50,
+    "optimizer": "AdamW",
+    "lr": 0.0003,
+    "min_lr": 1e-06,
+    "weight_decay": 0.0001,
+    "label_smoothing": 0.05,
+    "scheduler": "CosineAnnealingLR",
+    "amp": true,
+    "augmentation": "independent flip, affine crop/rotation/translation, brightness/contrast",
+    "split_source": "baseline_outputs/split.csv"
+  }
+}

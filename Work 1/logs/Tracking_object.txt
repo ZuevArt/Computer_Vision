@@ -1,0 +1,15 @@
+Ячейка 5 · Tracking_object.ipynb
+Разрешение: 1920 x 1080
+FPS: 30.00
+Кадров: 533
+Длительность: 17.77 с
+Ячейка 11 · Tracking_object.ipynb
+Центроид: (679, 313)
+Ячейка 15 · Tracking_object.ipynb
+{'output': 'Result.mp4',
+ 'fps': 30.0,
+ 'frames': 533,
+ 'source_frames': 533,
+ 'duration_seconds': 17.767,
+ 'detected_frames': 528,
+ 'detection_rate': 0.9906}

@@ -1,0 +1,119 @@
+{
+  "rod_test": {
+    "map50": 0.9924158272454441,
+    "map50_95": 0.7509116802948302,
+    "map75": 0.8575731211326489
+  },
+  "comparison": [
+    {
+      "training_labels": "Grounding DINO",
+      "map50": 0.8701536099304364,
+      "map50_95": 0.5246864109993706,
+      "map75": 0.5585825758227289
+    },
+    {
+      "training_labels": "CVAT",
+      "map50": 0.8815063417419374,
+      "map50_95": 0.5663205008386634,
+      "map75": 0.6166614783923864
+    }
+  ],
+  "confidence": 0.41100000000000003,
+  "operating_points": {
+    "val_max_f1": {
+      "confidence": 0.41100000000000003,
+      "precision": 0.935672514619883,
+      "recall": 0.7960199004975125,
+      "f1": 0.8602150537634409,
+      "tp": 160,
+      "fp": 11,
+      "fn": 41
+    },
+    "test_at_val_threshold": {
+      "confidence": 0.41100000000000003,
+      "precision": 0.9254385964912281,
+      "recall": 0.7508896797153025,
+      "f1": 0.8290766208251473,
+      "tp": 211,
+      "fp": 17,
+      "fn": 70
+    },
+    "test_max_f1": {
+      "confidence": 0.17500000000000002,
+      "precision": 0.8597785977859779,
+      "recall": 0.8291814946619217,
+      "f1": 0.8442028985507246,
+      "tp": 233,
+      "fp": 38,
+      "fn": 48
+    }
+  },
+  "benchmark": [
+    {
+      "backend": "PyTorch CPU",
+      "precision": "FP32",
+      "map50": 0.881532782385,
+      "map50_95": 0.5663490798963707,
+      "map75": 0.6166639137732339,
+      "mean_inference_ms": 124.80923757592046,
+      "p95_inference_ms": 154.737320006825,
+      "mean_pipeline_ms": 127.44110667880511,
+      "runtime": "PyTorchBackend",
+      "cpu_threads": 8,
+      "n": 165
+    },
+    {
+      "backend": "PyTorch NVIDIA GPU",
+      "precision": "FP32",
+      "map50": 0.8815063417419374,
+      "map50_95": 0.5663205008386634,
+      "map75": 0.6166614783923864,
+      "mean_inference_ms": 12.29668606185552,
+      "p95_inference_ms": 13.328320044092834,
+      "mean_pipeline_ms": 18.266641817789413,
+      "runtime": "PyTorchBackend",
+      "cpu_threads": null,
+      "n": 165
+    },
+    {
+      "backend": "ONNX CPU",
+      "precision": "FP32",
+      "map50": 0.881532782385,
+      "map50_95": 0.5663490798963707,
+      "map75": 0.6166639137732339,
+      "mean_inference_ms": 104.46958545680073,
+      "p95_inference_ms": 141.01785998791456,
+      "mean_pipeline_ms": 109.67314000749452,
+      "runtime": "CPUExecutionProvider",
+      "cpu_threads": 8,
+      "n": 165
+    },
+    {
+      "backend": "TensorRT NVIDIA GPU",
+      "precision": "FP16",
+      "map50": 0.8814018941531976,
+      "map50_95": 0.5654362651998872,
+      "map75": 0.6164193914513333,
+      "mean_inference_ms": 1.1390551529598958,
+      "p95_inference_ms": 3.786099981516599,
+      "mean_pipeline_ms": 6.78536787234021,
+      "runtime": "TensorRTBackend",
+      "cpu_threads": null,
+      "n": 165
+    }
+  ],
+  "hardware": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "cpu": "Intel Core i5-14600KF",
+    "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "onnxruntime": "1.32.0",
+    "tensorrt": "10.16.1.11",
+    "imgsz": 640,
+    "batch": 1,
+    "warmup": 10,
+    "repeats": 3,
+    "confidence": 0.41100000000000003
+  }
+}

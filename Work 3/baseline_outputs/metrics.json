@@ -1,0 +1,25 @@
+{
+  "best_epoch": 8,
+  "val_loss": 1.046906590461731,
+  "f1_micro": 0.8089415361100497,
+  "f1_macro": 0.6687009263039425,
+  "accuracy": 0.8089415361100497,
+  "train_size": 15699,
+  "val_size": 5234,
+  "test_size": 991,
+  "classes": 42,
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+  "config": {
+    "seed": 42,
+    "image_size": [
+      224,
+      224
+    ],
+    "batch_size": 64,
+    "epochs": 15,
+    "learning_rate": 0.001,
+    "val_size": 0.25,
+    "architecture": "SimpleCnn (original 2.2)",
+    "amp": true
+  }
+}

@@ -1,0 +1,13 @@
+﻿*.pt
+*.onnx
+*.engine
+*.zip
+*.mp4
+*.npy
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+Work 4/datasets/
+Work 4/models/
+Work 5/data/

@@ -1,0 +1,40 @@
+Failed to find real location of C:\Users\Artem\AppData\Local\Programs\Python\Python313\python.exe
+Executing cell 2
+IDEA-Research/grounding-dino-tiny@a2bb814 · cuda
+
+
+Loading weights:   0%|          | 0/978 [00:00<?, ?it/s]
+Loading weights:   5%|5         | 53/978 [00:00<00:01, 529.63it/s]
+Loading weights:  20%|##        | 200/978 [00:00<00:00, 1080.52it/s]
+Loading weights:  31%|###1      | 308/978 [00:00<00:00, 739.03it/s] 
+Loading weights:  40%|####      | 392/978 [00:00<00:01, 486.73it/s]
+Loading weights:  46%|####6     | 454/978 [00:00<00:01, 508.86it/s]
+Loading weights: 100%|##########| 978/978 [00:00<00:00, 1206.46it/s]
+
+Executing cell 4
+Обработано 50/282
+Обработано 100/282
+Обработано 150/282
+Обработано 200/282
+Обработано 250/282
+Обработано 282/282
+Изображений: 282 · рамок: 1332
+Изображений с рамками: 282
+Разбиение: {'train': 180, 'test': 57, 'val': 45}
+
+Executing cell 5
+ПР4_Предразметка_Grounding_DINO.ipynb:cell-5:15: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+
+Executing cell 7
+{
+  "train": {
+    "images": 180,
+    "boxes": 804
+  },
+  "val": {
+    "images": 45,
+    "boxes": 202
+  }
+}
+datasets\commons_auto\data.yaml
+
